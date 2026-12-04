@@ -1,0 +1,11 @@
+# KathaWorld HQ Development Rules
+- Owner is the final authority; never bypass approval or publishing gates.
+- Agents must never receive approve/publish permissions.
+- No paid AI calls without explicit owner approval.
+- AI is disabled in Phase 1; prefer local Ollama later.
+- Never commit secrets or expose server credentials to the browser.
+- Use TypeScript strict mode and validate API inputs.
+- All schema changes use new timestamped Supabase migrations.
+- Enable and test RLS for every public table.
+- Add authorization allow/deny tests.
+- Run `npm run typecheck` and `npm run build` before merging.

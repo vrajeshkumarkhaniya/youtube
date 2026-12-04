@@ -1,0 +1,12 @@
+# Phase 1 Acceptance
+- [ ] `npm install` succeeds.
+- [ ] Dashboard runs at localhost:5173.
+- [ ] API runs at localhost:4000; `/health` returns status ok.
+- [ ] Four agent roles appear in dashboard.
+- [ ] Unimplemented features are clearly labelled.
+- [ ] Migration applies to a clean Supabase project.
+- [ ] New users default to member.
+- [ ] Owner-only RLS access verified; anonymous/member denied.
+- [ ] No secrets in source or frontend bundle.
+- [ ] `npm run typecheck` and `npm run build` pass.
+- [ ] No YouTube publish endpoint exists in Phase 1.

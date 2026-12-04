@@ -1,0 +1,12 @@
+{
+  "name": "kathaworld-hq",
+  "private": true,
+  "version": "0.1.0",
+  "workspaces": ["apps/dashboard", "apps/api"],
+  "scripts": {
+    "dev": "concurrently \"npm run dev --workspace @kathaworld/dashboard\" \"npm run dev --workspace @kathaworld/api\"",
+    "build": "npm run build --workspace @kathaworld/dashboard && npm run build --workspace @kathaworld/api",
+    "typecheck": "npm run typecheck --workspace @kathaworld/dashboard && npm run typecheck --workspace @kathaworld/api"
+  },
+  "devDependencies": { "concurrently": "^9.2.1", "typescript": "^5.9.3" }
+}

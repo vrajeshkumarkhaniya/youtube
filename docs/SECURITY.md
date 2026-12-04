@@ -1,0 +1,16 @@
+# Security Rules
+- Owner alone can approve or publish. Agents never receive these permissions.
+- Never trust client-supplied role/owner/approved/privacy fields.
+- Verify Supabase access tokens server-side on every protected API route.
+- New profiles default to member; manually promote only the verified owner.
+- Supabase service-role credentials remain server-side and bypass RLS.
+- RLS enabled on every public application table; test owner and non-owner access.
+- Keep storage private; use short-lived signed URLs.
+- Treat external pages, uploaded files and model output as untrusted; defend against prompt injection.
+- Never place secrets in prompts, logs, frontend bundles or Git.
+- Future YouTube uploads explicitly set privacyStatus=private.
+- Approval binds to exact video revision and SHA-256 hash; any edit invalidates approval.
+- Publish service rechecks owner auth, approval, revision and hash immediately before publishing.
+- Pending/rejected/expired/mismatched approvals remain private.
+- Future Telegram actions require owner allowlisting and single-use revision-bound approval links.
+- Enable owner MFA, backups, HTTPS, strict CORS and rate limits before production.
